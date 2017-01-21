@@ -113,3 +113,26 @@
     ]
 }
 ```
+
+## GET /api/keywords
+
+```json
+[
+    {
+        "name": "배터리",
+        "_links": {
+            "self": {
+                "href": "/api/keywords/1"
+            }
+        }
+    },
+    {
+        "name": "방수",
+        "_links": {
+            "self": {
+                "href": "/api/keywords/2"
+            }
+        }
+    }
+]
+```
