@@ -27,7 +27,6 @@
 ### Response (`application/json`)
 ```json
 {
-    "id": 172,
     "name": "갤럭시 S7",
     "good": {
         "배터리": [
@@ -64,6 +63,53 @@
                 "source": "http://m.ppomppu.co.kr/new/bbs_view.php?id=phone&no=3215404"
             }
         ]
+    },
+    "_links": {
+        "self": {
+            "href": "/api/products/172"
+        }
     }
+}
+```
+
+## GET /api/products/findByKeywordIn?keyword=배터리,방수
+```json
+{
+    "배터리": [
+        {
+            "name": "갤럭시 S7",
+            "_links": {
+                "self": {
+                    "href": "/api/products/172"
+                }
+            }
+        },
+        {
+            "name": "엑스페리아 XZ",
+            "_links": {
+                "self": {
+                    "href": "/api/products/235"
+                }
+            }
+        }
+    ],
+    "방수": [
+        {
+            "name": "갤럭시 S7",
+            "_links": {
+                "self": {
+                    "href": "/api/products/172"
+                }
+            }
+        },
+        {
+            "name": "아이폰 7",
+            "_links": {
+                "self": {
+                    "href": "/api/products/145"
+                }
+            }
+        }
+    ]
 }
 ```
