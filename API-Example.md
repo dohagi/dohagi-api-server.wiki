@@ -1,14 +1,30 @@
-## POST /api/products/172/reviews
+## POST /api/products
 
+### Request (`application/json`)
 ```json
 {
-    "productId": 172,
-    "reviewUrl": "http://m.ppomppu.co.kr/new/bbs_view.php?id=phone&no=3226733"
+    "name": "갤럭시 S7"
 }
 ```
 
+### Response
+201 Created
+
+## POST /api/products/172/reviews
+
+### Request (`application/json`)
+```json
+{
+    "url": "http://m.ppomppu.co.kr/new/bbs_view.php?id=phone&no=3226733"
+}
+```
+
+### Response
+204 No Content
+
 ## GET /api/products/172
 
+### Response (`application/json`)
 ```json
 {
     "id": 172,
